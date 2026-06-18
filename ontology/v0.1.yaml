@@ -1,0 +1,13 @@
+# mini-alfred-kg ontology — v0.1
+#
+# PLACEHOLDER. Drafted Thursday–Friday of Week 1.
+#
+# v0.1 will define the core node and edge types for EPC contract intelligence:
+# Party, Clause, Obligation, Condition, TimeTrigger, Jurisdiction, and the
+# relationships between them. See ontology/README.md for the versioning approach
+# and docs/02-design-decisions.md for the rationale.
+
+version: "0.1"
+status: draft
+# entities: {}    # to be defined
+# relations: {}   # to be defined
